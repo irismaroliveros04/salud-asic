@@ -1,0 +1,7 @@
+Desde visual code studio o abrir la consola en la carpeta del proyecto y poner el comando
+php -S localhost:8000
+
+Luego entrar a la url: localhost:8000
+
+correo: admin@correo.com
+contraseña: admi123 

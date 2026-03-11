@@ -1,0 +1,19 @@
+{
+    "name": "irismar/salud-asic",
+    "autoload": {
+        "psr-4": {
+            "SaludAsic\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "irismaroliveros04",
+            "email": "irismaroliveros04@gmail.com"
+        }
+    ],
+    "require": {
+        "slim/slim": "4.*",
+        "slim/psr7": "^1.7",
+        "slim/php-view": "^3.4"
+    }
+}

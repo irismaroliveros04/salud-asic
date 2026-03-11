@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperar Contraseña | Programas de Salud</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <img src="../assets/img/logo_salud.png" alt="Logo" class="logo">
+      <h2><strong>¿Olvidaste tu contraseña?</strong></h2>
+      <p>Ingresa tu correo o nombre de usuario<br>y te enviaremos instrucciones</p>
+
+      <form action="enviar_recuperacion.php" method="POST">
+        <input type="text" name="correo_usuario" placeholder="Correo o Usuario" required>
+        <button type="submit">Enviar instrucciones</button>
+      </form>
+
+      <a href="/login.php" class="olvido">← Volver al inicio de sesión</a>
+    </div>
+  </div>
+</body>
+</html>
